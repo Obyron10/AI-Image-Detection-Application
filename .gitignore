@@ -1,0 +1,83 @@
+# =========================
+# ROOT PROJECT GITIGNORE
+# =========================
+
+
+# =====================================================
+# FRONTEND (Expo / React Native)
+# =====================================================
+
+# dependencies
+Frontend/node_modules/
+
+# Expo
+Frontend/.expo/
+Frontend/dist/
+Frontend/web-build/
+Frontend/expo-env.d.ts
+
+# Native
+Frontend/.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+Frontend/.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# TypeScript
+*.tsbuildinfo
+
+# generated native folders
+Frontend/ios/
+Frontend/android/
+
+# optional example app
+Frontend/app-example/
+
+
+# =====================================================
+# BACKEND (Python)
+# =====================================================
+
+# virtual env
+Backend/MainVenv/
+
+# python cache
+Backend/__pycache__/
+Backend/**/*.pyc
+
+# vscode
+Backend/.vscode/
+Frontend/.vscode/
+
+# python env files
+Backend/.env
+Backend/.env.*
+
+# firebase/service account keys
+*firebase*.json
+serviceAccountKey.json
+
+
+# =====================================================
+# GENERAL
+# =====================================================
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# secrets
+*.pem
+
+# logs
+*.log
